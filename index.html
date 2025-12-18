@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <script
+      src="https://code.jquery.com/jquery-3.2.1.js"
+      integrity="sha256-DZAnKJ/6XZ9si04Hgrsxu/8s717jcIzLy3oi35EouyE="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="main.css" />
+    <title>電卓</title>
+  </head>
+
+  <body>
+    <h3>電卓</h3>
+
+    <table>
+      <tr class="gamen">
+        <td class="gsmen_iti" colspan="5">
+          <input class="gamen_coler" type="text" id="kekka" disabled />
+        </td>
+      </tr>
+      <tr class="tipe_coler">
+        <td><button class="number button_coler">7</button></td>
+        <td><button class="number button_coler">8</button></td>
+        <td><button class="number button_coler">9</button></td>
+        <td><button class="number button_coler">*</button></td>
+        <td><button class="number button_coler">/</button></td>
+      </tr>
+      <tr class="tipe_coler">
+        <td><button class="number button_coler">4</button></td>
+        <td><button class="number button_coler">5</button></td>
+        <td><button class="number button_coler">6</button></td>
+        <td><button class="number button_coler">-</button></td>
+        <td><button id="clear" class="clear_coler">C</button></td>
+      </tr>
+      <tr class="tipe_coler">
+        <td><button class="number button_coler">1</button></td>
+        <td><button class="number button_coler">2</button></td>
+        <td><button class="number button_coler">3</button></td>
+        <td rowspan="2"><button class="number button_coler">+</button></td>
+        <td rowspan="2"><button id="keisan" class="button_coler">=</button></td>
+      </tr>
+      <tr class="tipe_coler">
+        <td colspan="2"><button class="number  button_coler">0</button></td>
+        <td><button class="number button_coler">.</button></td>
+      </tr>
+    </table>
+        <h3>小数点なし電卓</h3>
+    <table>
+      <tr class="gamen">
+        <td class="gsmen_iti" colspan="5">
+          <input class="gamen_coler" type="text" id="hyouji" disabled />
+        </td>
+      </tr>
+      <tr class="tipe_coler">
+        <td><button class="kazu button_coler">7</button></td>
+        <td><button class="kazu button_coler">8</button></td>
+        <td><button class="kazu button_coler">9</button></td>
+        <td><button class="kigou button_coler">*</button></td>
+        <td><button class="kigou button_coler">/</button></td>
+      </tr>
+      <tr class="tipe_coler">
+        <td><button class="kazu button_coler">4</button></td>
+        <td><button class="kazu button_coler">5</button></td>
+        <td><button class="kazu button_coler">6</button></td>
+        <td><button id="mainasu" class="button_coler">-</button></td>
+        <td><button id="kesu" class="clear_coler">C</button></td>
+      </tr>
+      <tr class="tipe_coler">
+        <td><button class="kazu button_coler">1</button></td>
+        <td><button class="kazu button_coler">2</button></td>
+        <td><button class="kazu button_coler">3</button></td>
+        <td rowspan="2"><button class="kigou button_coler">+</button></td>
+        <td rowspan="2"><button id="kotae" class="button_coler">=</button></td>
+      </tr>
+      <tr class="tipe_coler">
+        <td colspan="3"><button id="zero" class=" button_coler">0</button></td>
+      </tr>
+    </table>
+
+    <script src="main.js"></script>
+   <script src="sub.js"></script>
+  </body>
+</html>
